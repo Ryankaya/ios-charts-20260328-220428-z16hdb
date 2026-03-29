@@ -1,0 +1,550 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C3F08E8C579E19018188BF9 /* NearbySearchSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88F11841F25621DFA51B48C1 /* NearbySearchSnapshot.swift */; };
+		1E8499601B8F58BBAF117A45 /* NearbyQueryPreset.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ACA8CFF6FD6BAFDF90F6C66 /* NearbyQueryPreset.swift */; };
+		3C9DE015CF4B89C5E2C7D727 /* MapExplorerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1347C7DC3DEF61614DAA6029 /* MapExplorerViewModel.swift */; };
+		4B8CAFF71B7B8E34C627DEDA /* NearbyPlace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06AFE0231CF2ACEFFB7448BB /* NearbyPlace.swift */; };
+		5DABDD46CB698E2AA5B558F6 /* PlaceCoordinate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A95208D9C97C0B8B5FDA31C /* PlaceCoordinate.swift */; };
+		82B9396E628E23EADA128B29 /* MapKitExplorerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FA139EF2F7280FA1F7DF2F7 /* MapKitExplorerApp.swift */; };
+		894F64FBACCE7FD9F5F31963 /* NearbySearchError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 061F6B6FBCB512F3BC3EA1AE /* NearbySearchError.swift */; };
+		9CC9B06439F5DFC8F685BC41 /* MapViewport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58D4A739D9EC0A2430D1F429 /* MapViewport.swift */; };
+		A63F87584B947E6BDCE1F192 /* MapKitNearbySearchService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FA331FFA2F9062323661A9D /* MapKitNearbySearchService.swift */; };
+		B246D8E7BAE634E6125DA025 /* MapExplorerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08A5EC7FF52600A9E6FF63F4 /* MapExplorerViewModelTests.swift */; };
+		B4F48A08C6F0D505518B127F /* MapExplorerDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BEF57FBF6A90C4E22FC08ED /* MapExplorerDashboardView.swift */; };
+		BA4D3F1F21815143DBAE3385 /* NearbySearchServicing.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA4EA86A2D156E18C51FEFF1 /* NearbySearchServicing.swift */; };
+		CD37ECC4DF54FDA182D4FCF3 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2A123BAE1228F206C9A467E /* AppContainer.swift */; };
+		D5071F5000DF411DEB5A4754 /* SearchNearbyPlacesUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA4319B12CDC1552A54EF8C4 /* SearchNearbyPlacesUseCase.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D1D29C1DB37274433834D8CE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 307F75D2F603BFA95D866143 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F179FF59E85B30E01A67ECFE;
+			remoteInfo = "ios-mapkit-20260328-215846-yhks83";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		061F6B6FBCB512F3BC3EA1AE /* NearbySearchError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySearchError.swift; sourceTree = "<group>"; };
+		06AFE0231CF2ACEFFB7448BB /* NearbyPlace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyPlace.swift; sourceTree = "<group>"; };
+		08A5EC7FF52600A9E6FF63F4 /* MapExplorerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapExplorerViewModelTests.swift; sourceTree = "<group>"; };
+		1347C7DC3DEF61614DAA6029 /* MapExplorerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapExplorerViewModel.swift; sourceTree = "<group>"; };
+		2E73C6C525F1937648A85B2A /* ios-mapkit-20260328-215846-yhks83Tests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = "ios-mapkit-20260328-215846-yhks83Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		39614ECBEA2CC434988CD59C /* ios-mapkit-20260328-215846-yhks83.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "ios-mapkit-20260328-215846-yhks83.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3FA139EF2F7280FA1F7DF2F7 /* MapKitExplorerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapKitExplorerApp.swift; sourceTree = "<group>"; };
+		4ACA8CFF6FD6BAFDF90F6C66 /* NearbyQueryPreset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbyQueryPreset.swift; sourceTree = "<group>"; };
+		4FA331FFA2F9062323661A9D /* MapKitNearbySearchService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapKitNearbySearchService.swift; sourceTree = "<group>"; };
+		58D4A739D9EC0A2430D1F429 /* MapViewport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapViewport.swift; sourceTree = "<group>"; };
+		6BEF57FBF6A90C4E22FC08ED /* MapExplorerDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapExplorerDashboardView.swift; sourceTree = "<group>"; };
+		88F11841F25621DFA51B48C1 /* NearbySearchSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySearchSnapshot.swift; sourceTree = "<group>"; };
+		9A95208D9C97C0B8B5FDA31C /* PlaceCoordinate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceCoordinate.swift; sourceTree = "<group>"; };
+		AA4319B12CDC1552A54EF8C4 /* SearchNearbyPlacesUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchNearbyPlacesUseCase.swift; sourceTree = "<group>"; };
+		F2A123BAE1228F206C9A467E /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		FA4EA86A2D156E18C51FEFF1 /* NearbySearchServicing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NearbySearchServicing.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0976ED72F44B61702FFB2D25 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39614ECBEA2CC434988CD59C /* ios-mapkit-20260328-215846-yhks83.app */,
+				2E73C6C525F1937648A85B2A /* ios-mapkit-20260328-215846-yhks83Tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0AA9B147F69A6E3268B7DA10 /* MapKit */ = {
+			isa = PBXGroup;
+			children = (
+				4FA331FFA2F9062323661A9D /* MapKitNearbySearchService.swift */,
+			);
+			path = MapKit;
+			sourceTree = "<group>";
+		};
+		57527B6F48ACA7CC33167607 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				F012A1F04C7EDE1C2B6F7E88 /* Views */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		60E2560A7BD5A5FAECF6F96B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				58D4A739D9EC0A2430D1F429 /* MapViewport.swift */,
+				06AFE0231CF2ACEFFB7448BB /* NearbyPlace.swift */,
+				4ACA8CFF6FD6BAFDF90F6C66 /* NearbyQueryPreset.swift */,
+				88F11841F25621DFA51B48C1 /* NearbySearchSnapshot.swift */,
+				9A95208D9C97C0B8B5FDA31C /* PlaceCoordinate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		71C17CBB463F4245D7C8F7BE /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1347C7DC3DEF61614DAA6029 /* MapExplorerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		7595505AA014B3987A081DBB /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F2A123BAE1228F206C9A467E /* AppContainer.swift */,
+				3FA139EF2F7280FA1F7DF2F7 /* MapKitExplorerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AEFF739AEF24FB173ED1DBC7 /* Errors */ = {
+			isa = PBXGroup;
+			children = (
+				061F6B6FBCB512F3BC3EA1AE /* NearbySearchError.swift */,
+			);
+			path = Errors;
+			sourceTree = "<group>";
+		};
+		BDCB50508E6C78E9402405B5 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				08A5EC7FF52600A9E6FF63F4 /* MapExplorerViewModelTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		C5DB23930022099B779EE0BB /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				7595505AA014B3987A081DBB /* App */,
+				D81CE1B262AB1418A5E4E090 /* Application */,
+				D94F94F5DF98F5F4B1A40237 /* Domain */,
+				EAC0B0D746FFE163544D179B /* Infrastructure */,
+				57527B6F48ACA7CC33167607 /* Presentation */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		D81CE1B262AB1418A5E4E090 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				F9F623B5F8D8D6F1E06F1051 /* UseCases */,
+				71C17CBB463F4245D7C8F7BE /* ViewModels */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		D94F94F5DF98F5F4B1A40237 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				AEFF739AEF24FB173ED1DBC7 /* Errors */,
+				60E2560A7BD5A5FAECF6F96B /* Models */,
+				DA24E888716B7287846268B2 /* Protocols */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		DA24E888716B7287846268B2 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				FA4EA86A2D156E18C51FEFF1 /* NearbySearchServicing.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		E62F6CAF5807443C218B952A = {
+			isa = PBXGroup;
+			children = (
+				C5DB23930022099B779EE0BB /* Sources */,
+				BDCB50508E6C78E9402405B5 /* Tests */,
+				0976ED72F44B61702FFB2D25 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EAC0B0D746FFE163544D179B /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				0AA9B147F69A6E3268B7DA10 /* MapKit */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		F012A1F04C7EDE1C2B6F7E88 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6BEF57FBF6A90C4E22FC08ED /* MapExplorerDashboardView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F9F623B5F8D8D6F1E06F1051 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				AA4319B12CDC1552A54EF8C4 /* SearchNearbyPlacesUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		05794E310DCCCBDEBB35C2BB /* ios-mapkit-20260328-215846-yhks83Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F943A5249C55F98BC49CDB9C /* Build configuration list for PBXNativeTarget "ios-mapkit-20260328-215846-yhks83Tests" */;
+			buildPhases = (
+				C90FDBDC451CB5BAB2C7A656 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				21D89A6B11190261463CA033 /* PBXTargetDependency */,
+			);
+			name = "ios-mapkit-20260328-215846-yhks83Tests";
+			packageProductDependencies = (
+			);
+			productName = "ios-mapkit-20260328-215846-yhks83Tests";
+			productReference = 2E73C6C525F1937648A85B2A /* ios-mapkit-20260328-215846-yhks83Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F179FF59E85B30E01A67ECFE /* ios-mapkit-20260328-215846-yhks83 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6AE21C823742C27736A5890 /* Build configuration list for PBXNativeTarget "ios-mapkit-20260328-215846-yhks83" */;
+			buildPhases = (
+				6E0CF49A3214C4867AEFE2AF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "ios-mapkit-20260328-215846-yhks83";
+			packageProductDependencies = (
+			);
+			productName = "ios-mapkit-20260328-215846-yhks83";
+			productReference = 39614ECBEA2CC434988CD59C /* ios-mapkit-20260328-215846-yhks83.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		307F75D2F603BFA95D866143 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					05794E310DCCCBDEBB35C2BB = {
+						DevelopmentTeam = "";
+					};
+					F179FF59E85B30E01A67ECFE = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 84B9BFD362AF43BB1604714F /* Build configuration list for PBXProject "ios-mapkit-20260328-215846-yhks83" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E62F6CAF5807443C218B952A;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F179FF59E85B30E01A67ECFE /* ios-mapkit-20260328-215846-yhks83 */,
+				05794E310DCCCBDEBB35C2BB /* ios-mapkit-20260328-215846-yhks83Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E0CF49A3214C4867AEFE2AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD37ECC4DF54FDA182D4FCF3 /* AppContainer.swift in Sources */,
+				B4F48A08C6F0D505518B127F /* MapExplorerDashboardView.swift in Sources */,
+				3C9DE015CF4B89C5E2C7D727 /* MapExplorerViewModel.swift in Sources */,
+				82B9396E628E23EADA128B29 /* MapKitExplorerApp.swift in Sources */,
+				A63F87584B947E6BDCE1F192 /* MapKitNearbySearchService.swift in Sources */,
+				9CC9B06439F5DFC8F685BC41 /* MapViewport.swift in Sources */,
+				4B8CAFF71B7B8E34C627DEDA /* NearbyPlace.swift in Sources */,
+				1E8499601B8F58BBAF117A45 /* NearbyQueryPreset.swift in Sources */,
+				894F64FBACCE7FD9F5F31963 /* NearbySearchError.swift in Sources */,
+				BA4D3F1F21815143DBAE3385 /* NearbySearchServicing.swift in Sources */,
+				1C3F08E8C579E19018188BF9 /* NearbySearchSnapshot.swift in Sources */,
+				5DABDD46CB698E2AA5B558F6 /* PlaceCoordinate.swift in Sources */,
+				D5071F5000DF411DEB5A4754 /* SearchNearbyPlacesUseCase.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C90FDBDC451CB5BAB2C7A656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B246D8E7BAE634E6125DA025 /* MapExplorerViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		21D89A6B11190261463CA033 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F179FF59E85B30E01A67ECFE /* ios-mapkit-20260328-215846-yhks83 */;
+			targetProxy = D1D29C1DB37274433834D8CE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		573F74D3210032B7C27769BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ryankaya.ios-mapkit-20260328-215846-yhks83";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		79EFC9333D8192C508CC23D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ios-mapkit-20260328-215846-yhks83.app/ios-mapkit-20260328-215846-yhks83";
+			};
+			name = Debug;
+		};
+		7E4FDBF3BCF37FCF6367FA8D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ios-mapkit-20260328-215846-yhks83.app/ios-mapkit-20260328-215846-yhks83";
+			};
+			name = Release;
+		};
+		84676BB8EDF6693485D3817B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DB08C679F02C116D8392C22C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.1;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E11786AD6D2811FA0B7B2466 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.ryankaya.ios-mapkit-20260328-215846-yhks83";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		84B9BFD362AF43BB1604714F /* Build configuration list for PBXProject "ios-mapkit-20260328-215846-yhks83" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DB08C679F02C116D8392C22C /* Debug */,
+				84676BB8EDF6693485D3817B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A6AE21C823742C27736A5890 /* Build configuration list for PBXNativeTarget "ios-mapkit-20260328-215846-yhks83" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				573F74D3210032B7C27769BD /* Debug */,
+				E11786AD6D2811FA0B7B2466 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F943A5249C55F98BC49CDB9C /* Build configuration list for PBXNativeTarget "ios-mapkit-20260328-215846-yhks83Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79EFC9333D8192C508CC23D0 /* Debug */,
+				7E4FDBF3BCF37FCF6367FA8D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 307F75D2F603BFA95D866143 /* Project object */;
+}
